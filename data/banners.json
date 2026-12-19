@@ -4,6 +4,15 @@
       "title": "Anime Club at UC San Diego",
       "description": "Meetings every Monday, and other social events throughout the quarter! We also have a very active Discord server!",
       "image": "images/carousel_images/karaoke_banner.png"
+    },
+    {
+      "title": "",
+      "description": "",
+      "image": "images/carousel_images/af27_banner.png",
+      "link": {
+        "name": "Click here to go to the website!",
+        "address": "https://animefest.ameatucsd.org/"
+      }
     }
   ]
 }

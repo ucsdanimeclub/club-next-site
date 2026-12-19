@@ -73,7 +73,7 @@ export default function Home() {
                             <p>We host anime showings and other activities <strong style={{color: "red"}}>every Monday evening</strong>. We also hang out and
                                     organize weekend socials like karaoke, club dinner, beach day etc. </p>
                                 
-                            <p>Our largest event is our on-campus convention, <a href="https://animefest.ucsd.moe">Animefest</a>, 
+                            <p>Our largest event is our on-campus convention, <a href="https://animefest.ameatucsd.org">Animefest</a>, 
                                     which takes place every Winter Quarter, around February.</p>
 
                             <p>Check out our calendar to learn more about our events this quarter!</p>
